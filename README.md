@@ -1,3 +1,4 @@
+<img width="1375" height="741" alt="assetsdashboard_preview png" src="https://github.com/user-attachments/assets/69bd4a2f-fa27-4e56-a864-3d29a9c2d09b" />
 # Financial Performance Dashboard
 
 A Power BI dashboard analyzing Sales, Profit, and Discount trends across Countries, Products, and Customer Segments. I built this to understand the working of an enterprise, pulling out findings that would actually be worth acting on and providing an analysis on it.
